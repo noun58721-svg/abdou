@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>موقع  غارينا للشحن المجاني</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            height: 100vh;
+            margin: 0;
+            background-color: #f0f0f0;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 30px;
+            cursor: pointer;
+            background-color: #3498db;
+            color: white;
+            border: none;
+            border-radius: 5px;
+        }
+        #textContent {
+            margin-top: 20px;
+            font-size: 32px;
+            font-weight: bold;
+            color: #cb2f08;
+            display: none; /* مخفي في البداية */
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="mainTitle">مرحبا بك في موقع الشحن المجاني لغارينا هذا موقع سري لا تشاركه مع  صديقك في فري فاير</h1>
+
+    <button id="myButton">اضغط هنا</button>
+    <div id="textContent">
+       تم اختراق جهازك من طرف الهاكر777! وهذا قد يوصله الى كلماتك السرية ومعلوماتك الشخصية
+    </div>
+
+    <script>
+        const button = document.getElementById('myButton');
+        const textContent = document.getElementById('textContent');
+        const mainTitle = document.getElementById('mainTitle');
+
+        button.addEventListener('click', () => {
+            // عند الضغط على الزر يظهر النص ويختفي عنوان H1
+            textContent.style.display = 'block';
+            if (mainTitle) mainTitle.style.display = 'none';
+        });
+    </script>
+
+</body>
+</html>
